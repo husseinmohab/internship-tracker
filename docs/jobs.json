@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T02:53:16.301877+00:00",
+  "last_updated": "2026-12-09T00:02:52.110305+00:00",
   "jobs": [
     {
       "title": "Current DIMACS REU Participants",
@@ -327,6 +327,45 @@
       "id": "efd78dc0cd82"
     },
     {
+      "title": "Business Systems AI Intern",
+      "company": "Leidos",
+      "location": "",
+      "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External?q=analytics%20intern",
+      "posted_date": "2026-12-08",
+      "source": "Workday",
+      "type": null,
+      "start_date": "",
+      "role": "ds",
+      "date_confidence": "maybe",
+      "id": "23d1523aeac1"
+    },
+    {
+      "title": "Data Engineer Intern",
+      "company": "Leidos",
+      "location": "",
+      "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External?q=data%20engineer%20intern",
+      "posted_date": "2026-12-08",
+      "source": "Workday",
+      "type": null,
+      "start_date": "",
+      "role": "de",
+      "date_confidence": "maybe",
+      "id": "07b41a874f0a"
+    },
+    {
+      "title": "Software Engineering Intern - Summer 2027",
+      "company": "Mercury",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+      "posted_date": "2026-12-08",
+      "source": "Greenhouse",
+      "type": null,
+      "start_date": "",
+      "role": "swe",
+      "date_confidence": "maybe",
+      "id": "82558ca5c279"
+    },
+    {
       "title": "Research Internship — Open Benchmarks Red Team",
       "company": "Snorkel AI",
       "location": "San Francisco, CA (Hybrid)",
@@ -650,32 +689,6 @@
       "role": "ds",
       "date_confidence": "maybe",
       "id": "13c2a09d7b28"
-    },
-    {
-      "title": "Business Systems AI Intern",
-      "company": "Leidos",
-      "location": "",
-      "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External?q=analytics%20intern",
-      "posted_date": "2026-11-27",
-      "source": "Workday",
-      "type": null,
-      "start_date": "",
-      "role": "ds",
-      "date_confidence": "maybe",
-      "id": "23d1523aeac1"
-    },
-    {
-      "title": "Data Engineer Intern",
-      "company": "Leidos",
-      "location": "",
-      "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External?q=data%20engineer%20intern",
-      "posted_date": "2026-11-27",
-      "source": "Workday",
-      "type": null,
-      "start_date": "",
-      "role": "de",
-      "date_confidence": "maybe",
-      "id": "07b41a874f0a"
     },
     {
       "title": "Software Engineering Intern",
