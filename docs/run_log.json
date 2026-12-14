@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-13T04:57:22.434045+00:00",
+  "started_at": "2026-12-14T04:01:42.779861+00:00",
   "sources": {
     "Adzuna": {
       "raw_count": 2,
@@ -12,12 +12,12 @@
       "status": "ok"
     },
     "RemoteOK": {
-      "raw_count": 44,
+      "raw_count": 46,
       "error": null,
       "status": "ok"
     },
     "Greenhouse": {
-      "raw_count": 4918,
+      "raw_count": 4915,
       "error": null,
       "status": "ok"
     },
@@ -37,13 +37,13 @@
       "status": "ok"
     },
     "Workday": {
-      "raw_count": 200,
+      "raw_count": 202,
       "error": null,
       "status": "ok"
     }
   },
   "filtered_count": 64,
   "total_jobs": 243,
-  "finished_at": "2026-12-13T05:10:01.790724+00:00",
+  "finished_at": "2026-12-14T04:14:10.710829+00:00",
   "success": true
 }
