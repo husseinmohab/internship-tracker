@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T06:23:22.869721+00:00",
+  "last_updated": "2026-12-16T21:39:43.454375+00:00",
   "jobs": [
     {
       "title": "Current DIMACS REU Participants",
@@ -288,6 +288,110 @@
       "id": "3bdb0ce03387"
     },
     {
+      "title": "Software Engineer Intern",
+      "company": "Asana",
+      "location": "Warsaw",
+      "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": "Full-time",
+      "start_date": "",
+      "role": "swe",
+      "date_confidence": "maybe",
+      "id": "55b3dbf6e0a5"
+    },
+    {
+      "title": "Software Engineer Intern",
+      "company": "Asana",
+      "location": "Reykjavík",
+      "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": "Full-time",
+      "start_date": "",
+      "role": "swe",
+      "date_confidence": "maybe",
+      "id": "1179885c0906"
+    },
+    {
+      "title": "Software Engineering Intern",
+      "company": "Datadog",
+      "location": "Madrid, Spain",
+      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": null,
+      "start_date": "",
+      "role": "de",
+      "date_confidence": "maybe",
+      "id": "30a04fc75295"
+    },
+    {
+      "title": "Software Engineer Intern",
+      "company": "Asana",
+      "location": "Vancouver, BC",
+      "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": "Full-time",
+      "start_date": "",
+      "role": "swe",
+      "date_confidence": "maybe",
+      "id": "564c2981fe1c"
+    },
+    {
+      "title": "Research Internship — Frontier Benchmarks & Environments",
+      "company": "Snorkel AI",
+      "location": "San Francisco, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004?gh_jid=6275583004",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": null,
+      "start_date": "",
+      "role": "ra",
+      "date_confidence": "maybe",
+      "id": "1cc1322a5464"
+    },
+    {
+      "title": "Research Internship — Human AI Systems",
+      "company": "Snorkel AI",
+      "location": "San Francisco, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": null,
+      "start_date": "",
+      "role": "ra",
+      "date_confidence": "maybe",
+      "id": "5e8e130756b4"
+    },
+    {
+      "title": "Research Internship — Open Benchmarks Red Team",
+      "company": "Snorkel AI",
+      "location": "San Francisco, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": null,
+      "start_date": "",
+      "role": "ra",
+      "date_confidence": "maybe",
+      "id": "7b970fa818d5"
+    },
+    {
+      "title": "Research Internship — RL",
+      "company": "Snorkel AI",
+      "location": "San Francisco, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004?gh_jid=6277005004",
+      "posted_date": "2026-12-16",
+      "source": "Greenhouse",
+      "type": null,
+      "start_date": "",
+      "role": "ra",
+      "date_confidence": "maybe",
+      "id": "0d6af34ac23e"
+    },
+    {
       "title": "Software Engineering Intern",
       "company": "Leidos",
       "location": "",
@@ -444,32 +548,6 @@
       "id": "60445f7921b2"
     },
     {
-      "title": "Software Engineer Intern",
-      "company": "Asana",
-      "location": "Warsaw",
-      "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
-      "posted_date": "2026-12-14",
-      "source": "Greenhouse",
-      "type": "Full-time",
-      "start_date": "",
-      "role": "swe",
-      "date_confidence": "maybe",
-      "id": "55b3dbf6e0a5"
-    },
-    {
-      "title": "Software Engineer Intern",
-      "company": "Asana",
-      "location": "Reykjavík",
-      "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-      "posted_date": "2026-12-14",
-      "source": "Greenhouse",
-      "type": "Full-time",
-      "start_date": "",
-      "role": "swe",
-      "date_confidence": "maybe",
-      "id": "1179885c0906"
-    },
-    {
       "title": "Software Engineer, Internship - 2027",
       "company": "Brex",
       "location": "São Paulo, São Paulo, Brazil",
@@ -522,19 +600,6 @@
       "id": "23d1523aeac1"
     },
     {
-      "title": "Software Engineering Intern",
-      "company": "Datadog",
-      "location": "Madrid, Spain",
-      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-      "posted_date": "2026-12-11",
-      "source": "Greenhouse",
-      "type": null,
-      "start_date": "",
-      "role": "de",
-      "date_confidence": "maybe",
-      "id": "30a04fc75295"
-    },
-    {
       "title": "Systems, Integration and Software Engineer Intern",
       "company": "Leidos",
       "location": "",
@@ -546,19 +611,6 @@
       "role": "swe",
       "date_confidence": "maybe",
       "id": "f13586a7e8c1"
-    },
-    {
-      "title": "Software Engineer Intern",
-      "company": "Asana",
-      "location": "Vancouver, BC",
-      "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-      "posted_date": "2026-12-10",
-      "source": "Greenhouse",
-      "type": "Full-time",
-      "start_date": "",
-      "role": "swe",
-      "date_confidence": "maybe",
-      "id": "564c2981fe1c"
     },
     {
       "title": "Research Assistant – Human Factors / Sonar Systems",
