@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-19T17:23:30.834042+00:00",
+  "started_at": "2026-12-20T17:32:22.774013+00:00",
   "sources": {
     "Adzuna": {
       "raw_count": 2,
@@ -7,7 +7,7 @@
       "status": "ok"
     },
     "USAJobs": {
-      "raw_count": 103,
+      "raw_count": 102,
       "error": null,
       "status": "ok"
     },
@@ -17,7 +17,7 @@
       "status": "ok"
     },
     "Greenhouse": {
-      "raw_count": 4848,
+      "raw_count": 4838,
       "error": null,
       "status": "ok"
     },
@@ -27,7 +27,7 @@
       "status": "ok"
     },
     "iCIMS": {
-      "raw_count": 240,
+      "raw_count": 236,
       "error": null,
       "status": "ok"
     },
@@ -44,6 +44,6 @@
   },
   "filtered_count": 57,
   "total_jobs": 248,
-  "finished_at": "2026-12-19T17:36:09.512151+00:00",
+  "finished_at": "2026-12-20T17:45:04.611233+00:00",
   "success": true
 }
