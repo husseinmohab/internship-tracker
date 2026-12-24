@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-23T19:23:42.361643+00:00",
+  "started_at": "2026-12-24T19:17:55.930891+00:00",
   "sources": {
     "Adzuna": {
       "raw_count": 2,
@@ -7,17 +7,17 @@
       "status": "ok"
     },
     "USAJobs": {
-      "raw_count": 127,
+      "raw_count": 114,
       "error": null,
       "status": "ok"
     },
     "RemoteOK": {
-      "raw_count": 42,
+      "raw_count": 43,
       "error": null,
       "status": "ok"
     },
     "Greenhouse": {
-      "raw_count": 4759,
+      "raw_count": 4743,
       "error": null,
       "status": "ok"
     },
@@ -27,7 +27,7 @@
       "status": "ok"
     },
     "iCIMS": {
-      "raw_count": 227,
+      "raw_count": 234,
       "error": null,
       "status": "ok"
     },
@@ -37,13 +37,13 @@
       "status": "ok"
     },
     "Workday": {
-      "raw_count": 210,
+      "raw_count": 0,
       "error": null,
       "status": "ok"
     }
   },
-  "filtered_count": 52,
+  "filtered_count": 49,
   "total_jobs": 249,
-  "finished_at": "2026-12-23T19:36:22.618986+00:00",
+  "finished_at": "2026-12-24T19:30:25.063995+00:00",
   "success": true
 }
